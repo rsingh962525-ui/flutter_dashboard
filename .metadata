@@ -1,0 +1,39 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tooling to determine properties like
+# app presentation name and supported platforms.
+
+version:
+  revision: "2f708761e3e58a27a97d2a72be5bc2335b2c9d00"
+  channel: "stable"
+
+project_type: app
+
+# Tracks metadata associated with files in the .dart_tool directory.
+#
+# To reset the state of this file, run `flutter clean` inside the project root
+# directory. This files should be version controlled and should not be manually
+# edited.
+
+migration:
+  platforms:
+    - platform: root
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: android
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: ios
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: linux
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: macos
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: web
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+    - platform: windows
+      create_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00
+      base_revision: 2f708761e3e58a27a97d2a72be5bc2335b2c9d00

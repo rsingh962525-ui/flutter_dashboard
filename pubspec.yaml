@@ -1,0 +1,42 @@
+name: flutter_dashboard
+description: A modern office dashboard built with Flutter.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Layout
+  cupertino_icons: ^1.0.2
+  flutter_svg: ^2.0.7
+  google_fonts: ^6.1.0
+  
+  # State Management
+  provider: ^6.0.0
+  
+  # Date and Time
+  intl: ^0.19.0
+  
+  # Charts
+  fl_chart: ^0.66.0
+  
+  # Responsive Design
+  responsive_framework: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
